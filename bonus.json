@@ -1,52 +1,7 @@
 [
   {
-    "device_id": "715965",
+    "device_id": "010101",
     "password": "101",
-    "bonus": 10
-  },
-  {
-    "device_id": "312629",
-    "password": "102",
-    "bonus": 20
-  },
-  {
-    "device_id": "258578",
-    "password": "103",
-    "bonus": 2
-  },
-  {
-    "device_id": "845306",
-    "password": "104",
-    "bonus": 11
-  },
-  {
-    "device_id": "882559",
-    "password": "105",
-    "bonus": 11
-  },
-  {
-    "device_id": "610136",
-    "password": "106",
-    "bonus": 2
-  },
-  {
-    "device_id": "715965",
-    "password": "107",
-    "bonus": 20
-  },
-  {
-    "device_id": "984369",
-    "password": "108",
-    "bonus": 20
-  },
-  {
-    "device_id": "711699",
-    "password": "109",
-    "bonus": 3
-  },
-  {
-    "device_id": "402850",
-    "password": "110",
     "bonus": 10
   }
 ]
